@@ -1,0 +1,20 @@
+{
+  "name": "icd9cms",
+  "package": "icd9cms",
+  "version": "1.0.0",
+  "title": "مكتبة icd9cms — مكتبة icd9cms للغة APL للغة APL",
+  "description": "مكتبة icd9cms للغة APL. كلمات عربية للغة APL تلف حزمة icd9cms.",
+  "entry": "icd9cms_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "icd9cms"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "icd9cms"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-icd9cms"
+}
